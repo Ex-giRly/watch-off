@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Melody and Kuromi</title>
+    <style>
+    body {
+    background: linear-gradient(to bottom right, #ffe4f7, #dcd6ff);
+    font-family: 'Comic Neue', cursive;
+    color: #4b0082;
+   
+    }
+    
+    h1 {
+    color: #ff69b4;
+    text-align: center;
+   
+    }
+    
+    p {
+    color: #6a5acd;
+    text-align: center;
+    }
+    </style>
+</head>
+
+<body>
+    <h1>🎀🖤 Kawaii Chaos: My Melody & Kuromi’s Candycore World</h1>
+    <p>🎀🖤 *Kawaii Chaos: My Melody & Kuromi’s Candycore World* is a dreamy collision of soft pinks and edgy blacks,
+        where
+        sweetness meets sass in the most aesthetic way. My Melody brings the gentle charm of bows, bunnies, and pastel
+        picnics,
+        while Kuromi adds a mischievous twist with her punky attitude and skull accessories. Together, they create a
+        universe
+        that’s both cuddly and chaotic—perfect for those who love their cute with a side of rebellion. Whether it’s
+        stickers,
+        outfits, or room decor, this duo turns every space into a candy-colored mood board with just the right amount of
+        bite.
+
+    </p>
+    <p id="student1"></p>
+    <p id="student2"></p>
+
+    <script>
+        class student {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+            }
+        }
+
+        const student1 = new student("My Melody", 2012);
+        document.getElementById("student1").innerHTML = "My name is " + student1.name + " and I am " + student1.age();
+
+        const student2 = new student("Kuromi", 2010);
+        document.getElementById("student2").innerHTML = "My name is " + student2.name + " and I am " + student2.age();
+    </script>
